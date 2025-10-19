@@ -1,1 +1,1 @@
-# Welcome to the Cardano Japan Council 🇯🇵
+## Welcome to the Cardano Japan Council 🇯🇵
